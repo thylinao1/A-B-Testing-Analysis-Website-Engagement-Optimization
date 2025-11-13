@@ -78,6 +78,4 @@ The analysis demonstrates proper hypothesis testing methodology:
 
 This approach is applicable to any A/B test comparing means between two independent groups.
 
-## Author
 
-Maksim Tislenko
